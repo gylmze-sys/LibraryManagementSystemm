@@ -1,0 +1,175 @@
+// ============================================================
+//  KGM Kütüphane Bilgi Sistemi — Profesyonel Devlet Dairesi CSS
+// ============================================================
+
+// Google Fonts — Inter (Resmi & Modern)
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+// ==========================================
+//  AYDINLIK MOD (Light Mode)
+// ==========================================
+
+body.body--light {
+  background-color: #f0f2f5 !important;
+  color: #1a202c;
+
+  .q-page-container,
+  .q-page {
+    background-color: #f0f2f5 !important;
+  }
+
+  // Header — Koyu Lacivert Gradient
+  .q-header {
+    background: linear-gradient(135deg, #1a3a5c 0%, #1e4976 50%, #1a3a5c 100%) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+  }
+
+  // Sol Menü — Temiz Beyaz
+  .q-drawer {
+    background-color: #ffffff !important;
+    border-right: 1px solid #e2e8f0 !important;
+  }
+
+  // Kartlar — Temiz Beyaz, İnce Kenar
+  .q-card {
+    background-color: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06) !important;
+  }
+
+  // Tablo Başlıkları — Açık Gri
+  .q-table {
+    border-radius: 8px !important;
+
+    thead tr th {
+      background-color: #f7fafc !important;
+      color: #2d3748 !important;
+      font-weight: 600 !important;
+      font-size: 0.8rem !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.5px !important;
+      border-bottom: 2px solid #e2e8f0 !important;
+    }
+
+    tbody tr {
+      transition: background-color 0.15s ease;
+
+      &:hover {
+        background-color: #edf2f7 !important;
+      }
+    }
+
+    tbody tr td {
+      border-bottom: 1px solid #f0f2f5 !important;
+    }
+  }
+
+  // Sol Menü Öğeleri
+  .menu-list .q-item {
+    border-radius: 6px;
+    margin: 2px 8px;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background-color: #edf2f7;
+    }
+  }
+
+  // Dialog Overlay
+  .q-dialog__backdrop {
+    background-color: rgba(0, 0, 0, 0.4) !important;
+  }
+}
+
+// ==========================================
+//  KARANLIK MOD (Dark Mode)
+// ==========================================
+
+body.body--dark {
+  background-color: #0f1b2d !important;
+
+  .q-page-container,
+  .q-page {
+    background-color: #0f1b2d !important;
+  }
+
+  .q-header {
+    background: linear-gradient(135deg, #0d2137 0%, #132d4a 50%, #0d2137 100%) !important;
+  }
+
+  .q-drawer {
+    background-color: #162236 !important;
+    border-right: 1px solid #1e3a5f !important;
+  }
+
+  .q-card {
+    background-color: #162236 !important;
+    border: 1px solid #1e3a5f !important;
+  }
+
+  .q-table thead tr th {
+    background-color: #1a2d45 !important;
+    color: #a0aec0 !important;
+    border-bottom: 2px solid #2d4a6f !important;
+  }
+
+  .q-table tbody tr:hover {
+    background-color: #1a2d45 !important;
+  }
+}
+
+// ==========================================
+//  GENEL YARDIMCI STILLER
+// ==========================================
+
+// Profil Banner (Drawer üst kısmı)
+.drawer-profile-banner {
+  background: linear-gradient(135deg, #1a3a5c 0%, #2c5282 100%);
+}
+
+// Resmi Rozet Stilleri
+.q-chip {
+  font-weight: 500;
+}
+
+// Buton Geçişleri
+.q-btn {
+  transition: all 0.2s ease;
+  text-transform: none !important;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+// Input Alanları
+.q-field--outlined .q-field__control {
+  border-radius: 6px !important;
+}
+
+// Sayfa Başlıkları
+.text-h4 {
+  letter-spacing: -0.5px;
+}
+
+// Scroll Bar Özelleştirme
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0f2f5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a0aec0;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #718096;
+}
